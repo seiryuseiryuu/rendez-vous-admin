@@ -1,0 +1,94 @@
+[
+  {
+    "lang_code": "en",
+    "lang_name": "English"
+  },
+  {
+    "lang_code": "en-GB",
+    "lang_name": "英語 (英国)"
+  },
+  {
+    "lang_code": "it-IT",
+    "lang_name": "イタリア語"
+  },
+  {
+    "lang_code": "es-ES",
+    "lang_name": "スペイン語"
+  },
+  {
+    "lang_code": "pt-PT",
+    "lang_name": "ポルトガル語"
+  },
+  {
+    "lang_code": "nl-NL",
+    "lang_name": "オランダ語"
+  },
+  {
+    "lang_code": "pl-PL",
+    "lang_name": "ポーランド語"
+  },
+  {
+    "lang_code": "sv-SE",
+    "lang_name": "スウェーデン語"
+  },
+  {
+    "lang_code": "da-DK",
+    "lang_name": "デンマーク語"
+  },
+  {
+    "lang_code": "no-NO",
+    "lang_name": "ノルウェー語"
+  },
+  {
+    "lang_code": "fi-FI",
+    "lang_name": "フィンランド語"
+  },
+  {
+    "lang_code": "ru-RU",
+    "lang_name": "ロシア語"
+  },
+  {
+    "lang_code": "zh-TW",
+    "lang_name": "中国語 (繁体字)"
+  },
+  {
+    "lang_code": "ko-KR",
+    "lang_name": "韓国語"
+  },
+  {
+    "lang_code": "tr-TR",
+    "lang_name": "トルコ語"
+  },
+  {
+    "lang_code": "ar-SA",
+    "lang_name": "アラビア語"
+  },
+  {
+    "lang_code": "hi-IN",
+    "lang_name": "ヒンディー語"
+  },
+  {
+    "lang_code": "th-TH",
+    "lang_name": "タイ語"
+  },
+  {
+    "lang_code": "fr-FR",
+    "lang_name": "French"
+  },
+  {
+    "lang_code": "de-DE",
+    "lang_name": "German"
+  },
+  {
+    "lang_code": "ja-JP",
+    "lang_name": "Japanese"
+  },
+  {
+    "lang_code": "en-US",
+    "lang_name": "English (US)"
+  },
+  {
+    "lang_code": "zh-CN",
+    "lang_name": "Chinese"
+  }
+]
